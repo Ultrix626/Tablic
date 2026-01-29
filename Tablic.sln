@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tablic", "Tablic\Tablic.csproj", "{9040B111-DB66-45B4-A871-8753B5D2533B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tablic.Core", "Tablic.Core\Tablic.Core.csproj", "{6CB1641F-588C-4EE2-AD8B-429E1BAB765C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9040B111-DB66-45B4-A871-8753B5D2533B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9040B111-DB66-45B4-A871-8753B5D2533B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9040B111-DB66-45B4-A871-8753B5D2533B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9040B111-DB66-45B4-A871-8753B5D2533B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6CB1641F-588C-4EE2-AD8B-429E1BAB765C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6CB1641F-588C-4EE2-AD8B-429E1BAB765C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6CB1641F-588C-4EE2-AD8B-429E1BAB765C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6CB1641F-588C-4EE2-AD8B-429E1BAB765C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1AAB3BB8-5B0E-4BD7-A40E-D0E76B4C546E}
+	EndGlobalSection
+EndGlobal
