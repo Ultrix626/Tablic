@@ -1,22 +1,24 @@
-﻿using System.Collections.Generic;
-using Tablic.Core.Domain;
+﻿using Tablic.Core.Domain;
 
 namespace Tablic.Core.Gameplay
 {
     public class Table
     {
-        private readonly List<Card> TableCards;
+        private readonly List<Card> _cards;
 
         public Table() 
         {
-            TableCards = new List<Card>();
+            _cards = new List<Card>();
         }
 
+        public IReadOnlyList<Card> Cards => _cards;
 
-        public void addCard(Card card)
+        public void AddCard(Card card)
         {
-            TableCards.Add(card);
+            _cards.Add(card);
         }
+
+        //  TEST Eq.
 
     }
        
