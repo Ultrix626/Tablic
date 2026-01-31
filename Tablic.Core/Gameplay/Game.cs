@@ -7,6 +7,8 @@ namespace Tablic.Core.Gameplay
         private readonly Deck _deck;
         private readonly Table _table;
         private readonly List<Player> _players;
+        private int _currentPlayerIndex;
+        public Player CurrentPlayer => _players[_currentPlayerIndex];
 
         public Game (List<Player> players)
         {
@@ -19,6 +21,7 @@ namespace Tablic.Core.Gameplay
         {
             _deck.Shuffle();
             DealInitialCards();
+            _currentPlayerIndex = 0;
         }
 
         private void DealInitialCards()
@@ -38,9 +41,19 @@ namespace Tablic.Core.Gameplay
             }
         }
 
+        public void AdvanceTurn()
+        {
+            _currentPlayerIndex++;
+
+            if(_currentPlayerIndex >= _players.Count)
+            {
+                _currentPlayerIndex = 0;
+            }
+        }
+
         //  TEST Eq.
 
         public IReadOnlyList<Card> CurrentTableCards => _table.Cards;
-
+        
     }
 }
