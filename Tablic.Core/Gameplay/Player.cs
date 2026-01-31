@@ -18,6 +18,15 @@ namespace Tablic.Core.Gameplay
             _hand.Add(card);
         }
 
+        public Card PlayCard(int index)
+        {
+            if (index < 0 || index >= _hand.Count)
+                throw new ArgumentOutOfRangeException(nameof(index), "Invalid card indedx");
+
+            Card card = _hand[index];
+            _hand.RemoveAt(index);
+            return card;
+        }
 
 
         // TEST Eq.

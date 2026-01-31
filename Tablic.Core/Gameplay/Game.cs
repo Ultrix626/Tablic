@@ -51,6 +51,13 @@ namespace Tablic.Core.Gameplay
             }
         }
 
+        public void PlayCardFromCurrentPlayer(int cardIndex)
+        {
+            Card card = CurrentPlayer.PlayCard(cardIndex);
+            _table.AddCard(card);
+            AdvanceTurn();
+        }
+
         //  TEST Eq.
 
         public IReadOnlyList<Card> CurrentTableCards => _table.Cards;
